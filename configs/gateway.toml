@@ -1,0 +1,10 @@
+
+[gateway]
+protocol = "http3"
+transport = "quic"
+
+[dpdk]
+enabled = true
+
+[ebpf]
+tracing = true
